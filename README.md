@@ -17,6 +17,17 @@ Montevideo, Uruguay · Ciudadano de la Unión Europea
 
 ##  Proyectos destacados
 
+### [EDISON](https://github.com/miguelpanfilo/Edison)
+  *Proyecto de **Programación de Redes** · Universidad ORT Uruguay · trabajo en equipo*
+
+  Sistema distribuido de reservas y ventas de vehículos eléctricos: siete aplicaciones que se comunican por TCP, REST, gRPC, WebSocket, webhooks y RabbitMQ.
+  - **Protocolo propio sobre sockets TCP** con transferencia de imágenes en bloques, y servidores asíncronos que atienden muchos clientes a la vez.
+  - **Mensajería confiable:** outbox transaccional, colas quorum y colas de mensajes fallidos en RabbitMQ, con consumidores que escalan horizontalmente.
+  - **Integración entre servicios:** gRPC con *server streaming* para estadísticas en vivo, REST con JWT y webhook idempotente con reintentos.
+  - **Infraestructura:** todo containerizado con Docker Compose (imágenes multi-stage) y CI con GitHub Actions.
+
+  `C#` `.NET 8` `gRPC` `RabbitMQ` `MySQL` `WebSocket` `Docker`
+
 ### [DarkKitchen](https://github.com/miguelpanfilo/DarkKitchen)
 *Proyecto de **Diseño de Aplicaciones 2** · Universidad ORT Uruguay · trabajo en equipo*
 
