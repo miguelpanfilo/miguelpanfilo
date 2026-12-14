@@ -6,14 +6,15 @@ Tengo experiencia academica con **desarrollo backend con C# y .NET**, cuidando e
 
 Montevideo, Uruguay · Ciudadano de la Unión Europea
 
-## Tecnologías
+  ## Tecnologías
 
-- **Lenguajes:** C# · Java · JavaScript · TypeScript · Python · SQL
-- **Backend:** .NET · ASP.NET Core · Entity Framework Core · API REST · SignalR
-- **Frontend:** Angular · Blazor · RxJS · HTML/CSS
-- **Datos y DevOps:** SQL Server · Oracle · Docker · Git · GitHub Actions · Azure
-- **Diseño:** patrones de diseño (State, Visitor, Strategy, Factory, Facade) · SOLID · arquitectura en capas · reflection / plugins
-- **Prácticas:** TDD · Clean Code · Scrum · métricas de diseño (NDepend)
+  - **Lenguajes:** C# · Java · JavaScript · TypeScript · Python · SQL
+  - **Backend:** .NET · ASP.NET Core · Entity Framework Core · API REST · gRPC · SignalR · WebSocket · sockets TCP
+  - **Frontend:** Angular · Blazor · RxJS · HTML/CSS
+  - **Datos y DevOps:** SQL Server · MySQL · Oracle · RabbitMQ · Docker · Git · GitHub Actions · Azure
+  - **Diseño:** patrones de diseño (State, Visitor, Strategy, Factory, Facade) · SOLID · arquitectura en capas · reflection / plugins
+  - **Sistemas distribuidos:** mensajería asíncrona · outbox transaccional · async/await y concurrencia · JWT
+  - **Prácticas:** TDD · Clean Code · Scrum · métricas de diseño (NDepend)
 
 ##  Proyectos destacados
 
